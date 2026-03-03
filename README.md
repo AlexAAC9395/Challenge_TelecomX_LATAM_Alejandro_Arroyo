@@ -183,7 +183,7 @@ Abre un Pull Request
 Este proyecto está bajo la Licencia MIT - ver el archivo LICENSE para más detalles.
 
 ✨ Autores
-Tu Nombre - Análisis y Desarrollo - @Alex Arroyo
+Mucio Alejandro Arroyo Cabrera - Análisis y Desarrollo - @Alex Arroyo
 
 🙏 Agradecimientos
 Alura Latam por el desafío y los datos proporcionados
